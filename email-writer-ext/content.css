@@ -1,0 +1,45 @@
+/* content.css */
+.ai-reply-button {
+    background-color: #1a73e8; /*Gmail blue*/ 
+    color: white;
+    border: none;
+    border-radius: 18px; /*pill shape */ 
+    font-size: 14px;
+    font-weight: 500;
+    font-family: "Google Sans", Roboto, Arial, sans-serif;
+    padding: 0 16px;
+    height: 36px;
+    min-width: 80px;
+    line-height: 36px;
+    cursor: pointer;
+    user-select: none;
+    box-shadow: none;
+    transition: background-color 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.ai-reply-button:hover {
+    background-color: #1669c1; /* Darker blue on hover */ 
+}
+
+.ai-reply-button:disabled {
+    background-color: #a0c3ff; /*Light blue when disabled */ 
+    cursor: default;
+}
+
+.ai-reply-spinner {
+    border: 2px solid white;
+    border-top: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    width: 14px;
+    height: 14px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
